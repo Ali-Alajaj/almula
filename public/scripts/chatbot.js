@@ -69,13 +69,11 @@
         align-items: center;
         justify-content: center;
       }
-      #almula-chat-toggle .icon-close {
+
+      /* ─── Hide the entire bottom-right button while the chat is open ─── */
+      #almula-chat-toggle.is-open {
         display: none;
-        font-size: 28px;
-        line-height: 1;
       }
-      #almula-chat-toggle.is-open .icon-bot { display: none; }
-      #almula-chat-toggle.is-open .icon-close { display: block; }
 
       /* ─── Tooltip bubble above toggle button ─── */
       #almula-chat-tooltip {
@@ -578,7 +576,6 @@
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
           </svg>
         </span>
-        <span class="icon-close">✕</span>
       </button>
       <div id="almula-chat-overlay">
         <div id="almula-chat-window">
