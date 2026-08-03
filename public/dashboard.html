@@ -112,6 +112,11 @@
 <style>
         * { font-family: 'Noto Kufi Arabic', 'Inter', sans-serif !important; }
         .material-symbols-outlined { font-family: 'Material Symbols Outlined' !important; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        /* Dashboard table: keep every cell on one line; the page scrolls horizontally on small screens */
+        #dashboard-orders-body th,
+        #dashboard-orders-body td {
+          white-space: nowrap;
+        }
     </style>
 </head>
 <body class="bg-background text-on-background min-h-screen flex flex-col font-sans">
@@ -150,7 +155,7 @@
 <!-- Orders Card -->
 <div class="bg-surface-white rounded-lg border border-outline-variant shadow-sm overflow-hidden">
 <div class="overflow-x-auto">
-<table class="w-full text-right">
+<table class="w-full text-right" style="min-width: 760px;">
 <thead class="bg-surface-container text-on-surface-variant border-b border-outline-variant">
 <tr>
 <th class="py-3 px-4 md:px-6 font-label-md text-label-md font-semibold text-right">رقم الطلب</th>
