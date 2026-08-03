@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>الملا - المنتجات</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-secondary-fixed-variant": "#6417ab",
+                "on-primary-container": "#ffffff",
+                "on-primary": "#ffffff",
+                "background": "#f7f9fc",
+                "error-container": "#ffdad6",
+                "on-primary-fixed-variant": "#005235",
+                "error": "#ba1a1a",
+                "on-background": "#191c1e",
+                "surface-container-highest": "#e0e3e6",
+                "primary-fixed": "#8df7c1",
+                "secondary-fixed": "#efdbff",
+                "on-secondary-fixed": "#2b0052",
+                "secondary": "#7d39c4",
+                "background-subtle": "#F8F9FA",
+                "surface-container-low": "#f2f4f7",
+                "outline": "#6e7a71",
+                "surface-container-high": "#e6e8eb",
+                "primary-fixed-dim": "#71dba6",
+                "on-tertiary": "#ffffff",
+                "surface-variant": "#e0e3e6",
+                "primary-container": "#00875a",
+                "tertiary": "#9b403e",
+                "on-tertiary-fixed": "#410005",
+                "on-secondary": "#ffffff",
+                "surface": "#f7f9fc",
+                "on-surface": "#191c1e",
+                "tertiary-fixed-dim": "#ffb3af",
+                "on-tertiary-container": "#ffffff",
+                "outline-variant": "#bdcac0",
+                "savings-gold": "#FFC220",
+                "on-error-container": "#93000a",
+                "secondary-fixed-dim": "#dbb8ff",
+                "on-error": "#ffffff",
+                "surface-bright": "#f7f9fc",
+                "tertiary-fixed": "#ffdad7",
+                "on-primary-fixed": "#002113",
+                "inverse-primary": "#71dba6",
+                "inverse-surface": "#2d3133",
+                "surface-container": "#eceef1",
+                "on-surface-variant": "#3e4942",
+                "on-secondary-container": "#420079",
+                "inverse-on-surface": "#eff1f4",
+                "text-muted": "#5A5E62",
+                "secondary-container": "#b573ff",
+                "on-tertiary-fixed-variant": "#7d2a2a",
+                "surface-tint": "#006c47",
+                "surface-white": "#FFFFFF",
+                "tertiary-container": "#ba5855",
+                "surface-dim": "#d8dadd",
+                "text-main": "#2E2F32",
+                "surface-container-lowest": "#ffffff",
+                "primary": "#006b47"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-max": "1280px",
+                "margin-desktop": "24px",
+                "gutter": "16px",
+                "margin-mobile": "16px",
+                "base": "8px"
+        },
+        "fontFamily": {
+                "headline-lg": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "display-lg": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "body-lg": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "headline-md": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "headline-lg-mobile": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "price-lg": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "label-md": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "body-sm": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "body-md": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "price-sm": ["Noto Kufi Arabic", "Inter", "sans-serif"],
+                "sans": ["Noto Kufi Arabic", "Inter", "sans-serif"]
+        },
+        "fontSize": {
+                "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                "price-lg": ["28px", { "lineHeight": "32px", "fontWeight": "700" }],
+                "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                "price-sm": ["16px", { "lineHeight": "20px", "fontWeight": "700" }]
+        }
+    }},
+  }
+</script>
+<style>
+        * { font-family: 'Noto Kufi Arabic', 'Inter', sans-serif !important; }
+        .material-symbols-outlined { font-family: 'Material Symbols Outlined' !important; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined.fill { font-family: 'Material Symbols Outlined' !important; font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .add-to-cart-btn { transition: all 0.2s ease; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased font-sans">
+<!-- BEGIN: MainHeader -->
+<header class="bg-surface-container-lowest border-b border-surface-container sticky top-0 z-50" data-purpose="main-header">
+<div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+<!-- Right Side: Logo -->
+<div class="flex items-center gap-6 w-auto shrink-0">
+<a class="flex items-center gap-2" href="index.html">
+<img alt="Al Mulla Logo" class="h-12 w-12 object-contain" src="images/logo.jpeg"/>
+<span class="text-2xl font-bold text-primary">الملا</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-lg font-semibold text-primary hover:text-primary transition" href="browse.html">تسوق</a>
+<a class="text-lg font-semibold text-on-surface hover:text-primary transition" href="orders.html">طلباتي</a>
+</nav>
+</div>
+<!-- Center: Search Bar (hidden on mobile) -->
+<div class="hidden md:block flex-1 max-w-xl mx-4 lg:mx-8">
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input id="search-input" class="w-full bg-surface-container-low border border-outline-variant rounded-full py-2 pl-4 pr-10 focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/10 transition-shadow" placeholder="ابحث عن منتجات..." type="text"/>
+</div>
+</div>
+<!-- Left Side: Icons & Hamburger -->
+<div class="flex items-center justify-end gap-4 shrink-0">
+<a aria-label="Cart" href="checkout.html" class="text-on-surface-variant hover:text-primary relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="cart-badge absolute -top-2 -right-2 bg-savings-gold text-on-surface text-xs rounded-full h-5 w-5 flex items-center justify-center font-bold">0</span>
+</a>
+<button aria-label="Account" class="text-on-surface-variant hover:text-primary hidden md:block" onclick="openDrawer('account-drawer')">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button aria-label="Menu" class="md:hidden text-on-surface-variant hover:text-primary" onclick="openDrawer('mobile-nav-drawer')"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- Mobile Search (below header on mobile) -->
+<div class="md:hidden px-margin-mobile py-3 bg-surface-container-lowest border-b border-surface-container">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input id="search-input-mobile" class="w-full bg-surface-container-low border border-outline-variant rounded-full py-2 pl-4 pr-10 focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/10 transition-shadow" placeholder="ابحث عن منتجات..." type="text"/>
+</div>
+</div>
+<!-- Mobile Nav Drawer -->
+<div class="fixed inset-0 z-[60] hidden" id="mobile-nav-drawer">
+<div class="drawer-overlay absolute inset-0 bg-black/50 backdrop-blur-sm opacity-0 transition-opacity duration-300 ease-in-out" onclick="closeDrawer('mobile-nav-drawer')"></div>
+<div class="drawer-panel absolute inset-y-0 left-0 w-72 bg-surface-container-lowest shadow-xl flex flex-col -translate-x-full transition-transform duration-300 ease-in-out">
+<div class="p-4 border-b border-surface-container flex items-center justify-between">
+<span class="text-xl font-bold text-primary">القائمة</span>
+<button class="text-on-surface-variant hover:text-primary" onclick="closeDrawer('mobile-nav-drawer')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex-grow p-4 flex flex-col gap-4">
+<a class="text-lg font-medium text-on-surface hover:text-primary flex items-center gap-2" href="browse.html"><span class="material-symbols-outlined">storefront</span> تسوق</a>
+<a class="text-lg font-medium text-on-surface hover:text-primary flex items-center gap-2" href="orders.html"><span class="material-symbols-outlined">receipt_long</span> طلباتي</a>
+</nav>
+<div class="p-4 border-t border-surface-container">
+<button class="w-full flex items-center gap-3 p-3 rounded hover:bg-surface-container transition text-on-surface" onclick="switchDrawer('mobile-nav-drawer', 'account-drawer')">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-medium text-lg">حسابي</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Account Drawer -->
+<div class="fixed inset-0 z-[60] hidden" id="account-drawer">
+<div class="drawer-overlay absolute inset-0 bg-black/50 backdrop-blur-sm opacity-0 transition-opacity duration-300 ease-in-out" onclick="closeDrawer('account-drawer')"></div>
+<div class="drawer-panel absolute inset-y-0 left-0 w-72 bg-surface-container-lowest shadow-xl flex flex-col -translate-x-full transition-transform duration-300 ease-in-out">
+<div class="p-4 border-b border-surface-container flex items-center gap-3">
+<button class="text-on-surface-variant hover:text-primary md:hidden" onclick="switchDrawer('account-drawer', 'mobile-nav-drawer')">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary hidden md:block" onclick="closeDrawer('account-drawer')">
+<span class="material-symbols-outlined">close</span>
+</button>
+<span class="text-xl font-bold text-primary">حسابي</span>
+</div>
+<div class="flex-grow p-6 flex flex-col items-center">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-5xl text-on-surface-variant">person</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface">Account Name</h3>
+<p class="text-text-muted mt-1">user@example.com</p>
+</div>
+<div class="p-4 border-t border-surface-container flex flex-col gap-2">
+<a href="dashboard.html" class="w-full flex items-center justify-center gap-2 p-3 text-primary hover:bg-primary-fixed/10 rounded transition font-medium">
+<span class="material-symbols-outlined">dashboard</span>
+        لوحة التحكم
+      </a>
+<button class="w-full flex items-center justify-center gap-2 p-3 text-error hover:bg-error-container rounded transition font-medium">
+<span class="material-symbols-outlined">logout</span>
+        تسجيل الخروج
+      </button>
+</div>
+</div>
+</div>
+<!-- Filter Drawer (mobile) -->
+<div class="fixed inset-y-0 left-0 z-[60] w-72 bg-surface-container-lowest shadow-xl flex flex-col -translate-x-full transition-transform duration-300 ease-in-out md:hidden overflow-y-auto" id="filter-drawer">
+<div class="p-4 border-b border-surface-container flex justify-between items-center sticky top-0 bg-surface-container-lowest z-10">
+<span class="text-xl font-bold text-on-surface">تصفية</span>
+<button class="text-on-surface-variant hover:text-primary" id="close-filter-btn">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-4 space-y-6">
+<div class="bg-surface-white rounded-lg p-4 shadow-[0px_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">الفئات</h3>
+<ul class="space-y-3" id="mobile-category-list">
+<li class="text-text-muted text-sm py-2">جاري تحميل الفئات...</li>
+</ul>
+</div>
+</div>
+<div class="p-4 border-t border-surface-container mt-auto sticky bottom-0 bg-surface-container-lowest z-10">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary-container transition-colors" onclick="closeDrawer('filter-drawer')">
+        تطبيق
+    </button>
+</div>
+</div>
+<!-- Filter Overlay -->
+<div class="fixed inset-0 bg-on-background/50 z-[55] transition-opacity opacity-0 hidden md:hidden" id="filter-overlay"></div>
+<!-- Main Content Layout -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-8 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="hidden md:block md:col-span-3 lg:col-span-2 space-y-6">
+<div class="bg-surface-white rounded-lg p-4 shadow-[0px_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">الفئات</h3>
+<ul class="space-y-3" id="desktop-category-list">
+<li class="text-text-muted text-sm py-2" id="categories-loading">جاري تحميل الفئات...</li>
+</ul>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="col-span-1 md:col-span-9 lg:col-span-10">
+<!-- Mobile Filter Toggle -->
+<div class="md:hidden flex justify-between items-center mb-4">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">المنتجات</h2>
+<button class="flex items-center gap-2 bg-surface-white border border-outline-variant rounded-full px-4 py-2 text-on-surface font-label-md text-label-md hover:bg-surface-container-low transition-colors" id="mobile-filter-btn">
+<span class="material-symbols-outlined text-sm">tune</span>
+                    تصفية
+                </button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6" id="products-grid">
+<!-- Products loaded dynamically by products.js -->
+<div class="col-span-full text-center py-16">
+<div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
+<p class="text-text-muted">جاري تحميل المنتجات...</p>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex justify-center items-center gap-2" dir="rtl" id="pagination-container">
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-dim border-t border-outline-variant dark:border-outline flat no shadows full-width bottom mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-8 max-w-container-max mx-auto w-full gap-6 md:gap-gutter text-center md:text-right">
+<div class="flex flex-col gap-2 md:gap-4 order-2 md:order-1">
+<a href="index.html">
+<img alt="Logo" class="h-10 w-10 object-contain rounded-full mb-2 hidden md:block" src="images/logo.jpeg"/><span class="font-headline-md text-headline-md font-bold text-on-surface dark:text-inverse-on-surface hidden md:block">الملا</span>
+</a>
+<span class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© 2026 الملا. جميع الحقوق محفوظة.</span>
+</div>
+<div class="flex flex-col md:flex-row flex-wrap gap-4 md:gap-x-6 items-center md:justify-end order-1 md:order-2 w-full md:w-auto">
+<a href="index.html">
+<img alt="Logo" class="h-10 w-10 object-contain rounded-full mb-2 mx-auto md:hidden" src="images/logo.jpeg"/><span class="font-headline-md text-headline-md font-bold text-on-surface dark:text-inverse-on-surface md:hidden mb-2">الملا</span>
+</a>
+<div class="grid grid-cols-2 md:flex gap-4 w-full md:w-auto justify-items-center md:justify-items-start">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors Standard clickable links" href="#">المصدر</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors Standard clickable links" href="#">الكونسيرج</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors Standard clickable links" href="#">شروط الخدمة</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors Standard clickable links" href="#">سياسة الخصوصية</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors Standard clickable links col-span-2 md:col-span-1" href="#">اتصل بنا</a>
+</div>
+</div>
+</div>
+</footer>
+<script type="module" src="scripts/shared.js"></script>
+<script type="module" src="scripts/products.js"></script>
+<script src="scripts/chatbot.js"></script>
+</body></html>

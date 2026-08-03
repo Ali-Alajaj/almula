@@ -1,0 +1,379 @@
+[
+  {
+    "id": "6eb2dc2c",
+    "name": "حليب المراعي",
+    "priceCents": 1200,
+    "imageUrl": "https://img.ananinja.com/media/bra-public-files/services-admin/files/1e26964e-3e04-4726-8cbd-0474bc4b07fd?w=3840&q=75",
+    "keyWords": [
+      "ألبان",
+      "بقري",
+      "طازج",
+      "إفطار"
+    ],
+    "type": "dairy"
+  },
+  {
+    "id": "20589c87",
+    "name": "لبن زبادي",
+    "priceCents": 450,
+    "imageUrl": "https://img.ananinja.com/media/bra-public-files/services-admin/files/401d379c-4eab-4c0c-89d9-4c11dcd51e3e?w=3840&q=75",
+    "keyWords": [
+      "ألبان",
+      "زبادي",
+      "بروبيوتك",
+      "فطور"
+    ],
+    "type": "dairy"
+  },
+  {
+    "id": "9d83227c",
+    "name": "جبنة كيري",
+    "priceCents": 1800,
+    "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTgqTxiexq5GbhqSyQbh-XhBl4oehcKSKzBEKHx6WPy7tZFj8sXP3A9MJt9FECCGP0R11GNQl8EcraH-VT0fDgZ7uwOw8hHQLEMdg-NcF_DESRsnBjjvkR4Naop5s32p193KiiJcw&usqp=CAc",
+    "keyWords": [
+      "ألبان",
+      "مثلثات",
+      "دهنية",
+      "فطور"
+    ],
+    "type": "dairy"
+  },
+  {
+    "id": "ededae23",
+    "name": "لبنة",
+    "priceCents": 900,
+    "imageUrl": "https://waw.sa/sites/default/files/styles/height380/public/2019/02/28/1551384100599888201-8690565040720.jpg?itok=wByyqk5t",
+    "keyWords": [
+      "ألبان",
+      "مصفاة",
+      "شامية",
+      "فطور"
+    ],
+    "type": "dairy"
+  },
+  {
+    "id": "3f0df6f8",
+    "name": "بيبسي",
+    "priceCents": 150,
+    "imageUrl": "https://www.pepsi.com/prod/s3fs-public/2026-01/product_image_pepsi_0.png",
+    "keyWords": [
+      "غازية",
+      "معلبة",
+      "باردة",
+      "كولا"
+    ],
+    "type": "drink"
+  },
+  {
+    "id": "51e40c78",
+    "name": "شاي ليبتون",
+    "priceCents": 1100,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9_P8MzF1P9mEbjZ-xDTlClJnvqQiEmo2s-WFluFH9vQ&s=10",
+    "keyWords": [
+      "أكياس",
+      "ساخن",
+      "أصفر",
+      "مشروب"
+    ],
+    "type": "drink"
+  },
+  {
+    "id": "3dad3637",
+    "name": "قهوة سعودية",
+    "priceCents": 2500,
+    "imageUrl": "https://cdn.salla.sa/xxvEg/a22c81cd-3765-499a-9c20-cfd139d6b428-1000x1000-dTlUtByKlgFD90Ya95ltKyRQXrZFsyBjXI2mpX3B.png",
+    "keyWords": [
+      "دلة",
+      "هيل",
+      "ضيافة",
+      "سعودية"
+    ],
+    "type": "drink"
+  },
+  {
+    "id": "4e1b72eb",
+    "name": "عصير المراعي برتقال",
+    "priceCents": 600,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShw5KQziyTdm53cTIwpMKnTz69IaX4xrLXUiBcJu0OIg&s",
+    "keyWords": [
+      "فواكه",
+      "منعش",
+      "طبيعي",
+      "علبة"
+    ],
+    "type": "drink"
+  },
+  {
+    "id": "6285d5c1",
+    "name": "مياه نستله الصحية",
+    "priceCents": 100,
+    "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSqxkOWvSCrTEdhIrsOTROOku4lpmpBcAOdO9Gt0b6NKqLSAcT9PzhCN7h6cMSjyr_7z3ZvoC26ZWzLLqgxUT4vvhWFMkFWjegzPCOLasqf2Xv2ihYTAqnxskSWRqgtJScHEw&usqp=CAc",
+    "keyWords": [
+      "زجاجة",
+      "معدنية",
+      "نقية",
+      "شرب"
+    ],
+    "type": "drink"
+  },
+  {
+    "id": "110565b4",
+    "name": "دجاج كامل مجمد",
+    "priceCents": 2200,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSq_zClfFU0EUq85hHcoWnQ9VO5_SZYVCT3L-Sy4VRw&s=10",
+    "keyWords": [
+      "مجمد",
+      "طازج",
+      "بروتين",
+      "طبخ"
+    ],
+    "type": "meat"
+  },
+  {
+    "id": "e146b279",
+    "name": "لحم غنم طازج",
+    "priceCents": 6500,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShK8WN7p0e_H2VVdTk_HPWjhFxb1PhWVjdRWWpEl_cSg&s=10",
+    "keyWords": [
+      "ضاني",
+      "طازج",
+      "مشاوي",
+      "بروتين"
+    ],
+    "type": "meat"
+  },
+  {
+    "id": "58d9cb9c",
+    "name": "لحم بقري مفروم",
+    "priceCents": 4200,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVIc2L1RZE43FGvixi8d1GH90QfI_Tq-KeIYdBJiKvRw&s=10",
+    "keyWords": [
+      "مفروم",
+      "طازج",
+      "بروتين",
+      "كباب"
+    ],
+    "type": "meat"
+  },
+  {
+    "id": "571a7a2d",
+    "name": "كبدة دجاج",
+    "priceCents": 1500,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlUcAMOse5D5ybkhi3naGVoJU5Ib6bOrSeoL3JrfkBQ&s",
+    "keyWords": [
+      "أحشاء",
+      "طازج",
+      "بروتين",
+      "مقلي"
+    ],
+    "type": "meat"
+  },
+  {
+    "id": "58c15ecd",
+    "name": "سجق لحم",
+    "priceCents": 2800,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqqUQHWGxkWkjC5WrkwKwlNLUjDTR5xiIITHka02PfRQ&s",
+    "keyWords": [
+      "مصنع",
+      "مشاوي",
+      "بروتين",
+      "مجمد"
+    ],
+    "type": "meat"
+  },
+  {
+    "id": "7a1fc973",
+    "name": "تمر عجوة",
+    "priceCents": 3500,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLOqzBfnEcuUUOfCxXqwYoJ4fYjNwa2T2MAoYaxPhvHA&s=10",
+    "keyWords": [
+      "مدينة",
+      "فاكهة",
+      "رمضان",
+      "سعودي"
+    ],
+    "type": "fruits/vegetable"
+  },
+  {
+    "id": "322181db",
+    "name": "تمر سكري",
+    "priceCents": 3000,
+    "imageUrl": "https://images.pexels.com/photos/15913423/pexels-photo-15913423.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop",
+    "keyWords": [
+      "فاكهة",
+      "طبيعي",
+      "قصيم",
+      "سعودي"
+    ],
+    "type": "fruits/vegetable"
+  },
+  {
+    "id": "d872251e",
+    "name": "طماطم",
+    "priceCents": 500,
+    "imageUrl": "https://images.pexels.com/photos/33499935/pexels-photo-33499935.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop",
+    "keyWords": [
+      "خضار",
+      "طازج",
+      "أحمر",
+      "سلطة"
+    ],
+    "type": "fruits/vegetable"
+  },
+  {
+    "id": "31e7aa7a",
+    "name": "خيار",
+    "priceCents": 450,
+    "imageUrl": "https://images.pexels.com/photos/2329440/pexels-photo-2329440.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop",
+    "keyWords": [
+      "خضار",
+      "طازج",
+      "أخضر",
+      "سلطة"
+    ],
+    "type": "fruits/vegetable"
+  },
+  {
+    "id": "d1417568",
+    "name": "ليمون",
+    "priceCents": 400,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUMZyyOiDF0lkWSyQPxCQseTYqIlA8SAMgsg64kH6lbw&s=10",
+    "keyWords": [
+      "حمضيات",
+      "طازج",
+      "أصفر",
+      "عصير"
+    ],
+    "type": "fruits/vegetable"
+  },
+  {
+    "id": "87c43e83",
+    "name": "مناديل ورقية",
+    "priceCents": 1000,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRInvHP8SLlCE_qj01Yhs8w5MGiqk_7fQG5T_dVT6M7Zw&s",
+    "keyWords": [
+      "ورقية",
+      "علبة",
+      "منزلية",
+      "نظافة"
+    ],
+    "type": "home"
+  },
+  {
+    "id": "60fadca4",
+    "name": "صابون استحمام",
+    "priceCents": 800,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS6BnO7DLuElCXdU9FVYMI0X-kb289ywN0DG22UsbDhw&s=10",
+    "keyWords": [
+      "نظافة",
+      "شخصية",
+      "معطر",
+      "حمام"
+    ],
+    "type": "home"
+  },
+  {
+    "id": "76f7c9af",
+    "name": "منظف تايد",
+    "priceCents": 2200,
+    "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQkwESCfsvI2TSkb5dYtUE0Hqy7fxPI7C7g6KYV4uxJuaRl6cO6ml-vgY6zLSR7rv8kksB7VpTNbhi3bM3BSePJe47s7y5ZaP0TxlR-2STwNene8hFcUYPhMFqDZT3b_g6X&usqp=CAc",
+    "keyWords": [
+      "غسيل",
+      "ملابس",
+      "بودرة",
+      "منزلية"
+    ],
+    "type": "home"
+  },
+  {
+    "id": "5c11d089",
+    "name": "أكياس بلدية",
+    "priceCents": 700,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRSfFEZFeG71NKT1pkZdbmD3PGXd-3OTPiwXvTOaf2yA&s=10",
+    "keyWords": [
+      "بلاستيك",
+      "منزلية",
+      "زبالة",
+      "مطبخ"
+    ],
+    "type": "home"
+  },
+  {
+    "id": "4c7b7343",
+    "name": "معطر جو",
+    "priceCents": 1500,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKRHKZ7D768qX6Hqn9rHqbhZ-xtNJkUZNOIWLTW3-bAg&s=10",
+    "keyWords": [
+      "رذاذ",
+      "منزلية",
+      "رائحة",
+      "منعش"
+    ],
+    "type": "home"
+  },
+  {
+    "id": "a781f906",
+    "name": "خبز عربي",
+    "priceCents": 300,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVDJc1OFS34GQu2Z2GWgiN7FIAFXp0K7ydAqugjoI4Lw&s=10",
+    "keyWords": [
+      "مخبوزات",
+      "طازج",
+      "رقيق",
+      "سفرة"
+    ],
+    "type": "bakery"
+  },
+  {
+    "id": "96cd48c4",
+    "name": "خبز تميس",
+    "priceCents": 500,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQenyjmxEsZNr0K2A7r36OObiR87w8uhMFV3m1vfvOUdA&s=10",
+    "keyWords": [
+      "مخبوزات",
+      "طازج",
+      "تنور",
+      "سعودي"
+    ],
+    "type": "bakery"
+  },
+  {
+    "id": "768a1fd1",
+    "name": "كرواسان",
+    "priceCents": 700,
+    "imageUrl": "https://images.pexels.com/photos/19296861/pexels-photo-19296861.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop",
+    "keyWords": [
+      "مخبوزات",
+      "فرنسي",
+      "زبدة",
+      "إفطار"
+    ],
+    "type": "bakery"
+  },
+  {
+    "id": "858ee3a7",
+    "name": "دونات",
+    "priceCents": 600,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQivsgfSDaCfmxouAUJ2NpF6glvKSYRozsFOnfJD8LPCg&s=10",
+    "keyWords": [
+      "مخبوزات",
+      "محلى",
+      "سكر",
+      "حلويات"
+    ],
+    "type": "bakery"
+  },
+  {
+    "id": "8e71a77d",
+    "name": "بسكوت أبو ولد",
+    "priceCents": 400,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5xMJRjIN3pFywLwERrGxMP_Yb44nrbsF7moKbPuyY6A&s",
+    "keyWords": [
+      "مخبوزات",
+      "مقرمش",
+      "تسالي",
+      "أطفال"
+    ],
+    "type": "bakery"
+  }
+]
